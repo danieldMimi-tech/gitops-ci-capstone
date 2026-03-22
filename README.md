@@ -1,1 +1,0 @@
-# gitops-ci-capstone
